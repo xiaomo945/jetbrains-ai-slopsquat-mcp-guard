@@ -1,0 +1,77 @@
+<idea-plugin>
+    <id>com.tryouraitools.slopsquat-mcp-guard</id>
+    <name>AI SlopSquat &amp; MCP Config Guard</name>
+    <version>1.0.0</version>
+    <vendor email="support@tryouraitools.com" url="https://tryouraitools.com/tools/vibecheck-rls-claude-audit/?utm_source=jetbrains&amp;utm_medium=marketplace&amp;utm_campaign=exp004_slopsquat">Flying Hippo Tech</vendor>
+
+    <description><![CDATA[
+        <p><b>Stop AI-hallucinated supply-chain attacks (slopsquatting) and unsafe MCP server configs before they hit production.</b> Built for IntelliJ IDEA, WebStorm, PyCharm, GoLand, PhpStorm, Rider, and JetBrains Junie.</p>
+        <p><b>Company card friendly:</b> Instant PDF/VAT receipt via Creem for 60-second expense reimbursement.</p>
+
+        <h3>Free Local Zero-Upload Scanner ($0)</h3>
+        <ul>
+            <li><b>Phantom &amp; Slopsquat Package Detection</b> (<code>package.json</code>, <code>requirements.txt</code>, <code>pyproject.toml</code>): catches typosquats of popular npm/PyPI libraries, unpinned wildcards (<code>*</code>, <code>latest</code>), raw <code>http://</code> URLs, and suspicious AI-generated package patterns.</li>
+            <li><b>MCP Config Risk Audit</b> (<code>.junie/mcp.json</code>, <code>mcp.json</code>, <code>.cursor/mcp.json</code>, <code>.vscode/mcp.json</code>, <code>claude_desktop_config.json</code>): flags hardcoded plaintext secrets (<code>sk-</code>, <code>ghp_</code>, <code>xoxb-</code>, <code>AKIA</code>, <code>creem_</code>, <code>Bearer</code>), unpinned <code>npx -y</code> / <code>uvx</code> commands, broad filesystem roots, and non-localhost <code>http://</code> endpoints.</li>
+            <li><b>100% Local Static Analysis</b>: zero source code or secret values ever leave your machine.</li>
+        </ul>
+
+        <h3>Optional Live Verification &amp; Pro Export (Creem)</h3>
+        <ul>
+            <li><b>Free Live Sandbox</b>: 5 free daily live npm/PyPI existence, 30-day age, and OSV.dev CVE checks (package names only, no signup).</li>
+            <li><b>30-Day Starter Pass ($9 one-time for 30 days, no auto-renew)</b>: 1,000 live checks via instant <code>ch_...</code> checkout ID activation.</li>
+            <li><b>Starter Pro ($19/mo)</b>: 1,000 live checks/mo + 1-click SARIF 2.1.0 &amp; Markdown PR security report export.</li>
+            <li><b>Annual Pro Bundle ($49/yr)</b>: 10,000 live checks/mo across IDE and Hosted MCP gateway.</li>
+        </ul>
+
+        <p><a href="https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx">Get $9 Starter Pass (30d, 1,000 calls)</a> |
+           <a href="https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1">Starter Pro ($19/mo)</a> |
+           <a href="https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv">Annual Pro ($49/yr)</a></p>
+        <p><a href="https://tryouraitools.com/privacy">Privacy Policy</a></p>
+    ]]></description>
+
+    <change-notes><![CDATA[
+        <ul>
+            <li>Initial JetBrains Marketplace release matching Open VSX v1.0.4 ruleset (<code>308+</code> installs, #1 in slopsquat).</li>
+            <li>Supports local zero-upload scanning of <code>package.json</code>, <code>requirements.txt</code>, <code>pyproject.toml</code>, <code>.junie/mcp.json</code>, and MCP config files.</li>
+            <li>Adds 5 free daily live OSV/registry checks, instant <code>ch_...</code> activation, SARIF 2.1.0 export, and 1-click Copy Manager Expense Note.</li>
+        </ul>
+    ]]></change-notes>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="SlopSquat Guard"
+                    anchor="right"
+                    factoryClass="com.tryouraitools.slopsquat.SlopSquatToolWindowFactory"/>
+        <notificationGroup id="AI SlopSquat Guard" displayType="BALLOON"/>
+    </extensions>
+
+    <actions>
+        <group id="com.tryouraitools.slopsquat.ToolsGroup"
+               text="AI SlopSquat &amp; MCP Guard"
+               description="Audit dependencies and MCP configs for slopsquatting and security risks"
+               popup="true">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+            <action id="com.tryouraitools.slopsquat.ScanWorkspace"
+                    class="com.tryouraitools.slopsquat.ScanWorkspaceAction"
+                    text="Scan Project Dependencies &amp; MCP Configs (Free Local)"
+                    description="Zero-upload local scan of package.json, requirements.txt, pyproject.toml, and MCP configs"/>
+            <action id="com.tryouraitools.slopsquat.LiveVerify"
+                    class="com.tryouraitools.slopsquat.LiveVerifyAction"
+                    text="Verify Live npm/PyPI 404 &amp; OSV CVEs (5 Free/Day)"
+                    description="Explicit opt-in cloud check sending package names only to Hosted MCP gateway"/>
+            <action id="com.tryouraitools.slopsquat.ExportSarif"
+                    class="com.tryouraitools.slopsquat.ExportSarifAction"
+                    text="Export SARIF 2.1.0 &amp; Markdown Security Report"
+                    description="Write .slopsquat-guard/report.sarif.json and security-report.md"/>
+            <action id="com.tryouraitools.slopsquat.ActivateKey"
+                    class="com.tryouraitools.slopsquat.ActivateKeyAction"
+                    text="Activate $9 Starter Pass (Paste ch_... Checkout ID)"
+                    description="Claim and save your Pro Bearer key in JetBrains PasswordSafe"/>
+            <action id="com.tryouraitools.slopsquat.CopyExpenseNote"
+                    class="com.tryouraitools.slopsquat.CopyExpenseNoteAction"
+                    text="Copy 60s Manager Expense Note (PDF/VAT Receipt)"
+                    description="Copy company-card reimbursement note with Creem PDF/VAT invoice links"/>
+        </group>
+    </actions>
+</idea-plugin>

@@ -11,7 +11,7 @@ Stop AI-hallucinated supply-chain attacks (**slopsquatting**) and unsafe **MCP s
 ## Features
 - **Local Zero-Upload Static Scanner ($0)**: Audits `package.json`, `requirements.txt`, `pyproject.toml`, `.junie/mcp.json`, `.cursor/mcp.json`, `.vscode/mcp.json`, `mcp.json`, and `claude_desktop_config.json`.
 - **Catches AI Supply-Chain & MCP Risks**: Damerau-Levenshtein typosquatting of popular npm/PyPI libraries, suspicious AI package suffixes, `*`/`latest` wildcards, plaintext `http://` URLs, hardcoded secrets (`sk-`, `ghp_`, `xoxb-`, `AKIA`, `creem_`, `Bearer`), unpinned `npx -y`/`uvx`, and broad root filesystem mounts (`/`, `C:\`).
-- **Explicit Opt-In Live Cloud Check (5 Free/Day)**: Sends package names only (never source code or secrets) to `https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/mcp` to check live npm/PyPI 404 existence, `<30d` slopsquat age, and OSV.dev CVEs.
+- **Explicit Opt-In Live Cloud Check (5 Free/Day)**: Sends package names only (never source code or secrets) to `https://slopsquat-api.tryouraitools.com/mcp` to check live npm/PyPI 404 existence, `<30d` slopsquat age, and OSV.dev CVEs.
 - **1-Step `ch_...` Activation**: Paste your Creem checkout ID into `Tools -> AI SlopSquat & MCP Guard -> Activate $9 Starter Pass` to claim and store your Bearer key in JetBrains `PasswordSafe`.
 - **SARIF 2.1.0 & Markdown Export + 60s Manager Expense Note**: Built directly into the `SlopSquat Guard` Tool Window.
 

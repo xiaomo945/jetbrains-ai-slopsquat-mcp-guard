@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>com.tryouraitools.slopsquat-mcp-guard</id>
     <name>AI SlopSquat &amp; MCP Config Guard</name>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <vendor email="support@tryouraitools.com" url="https://tryouraitools.com/tools/vibecheck-rls-claude-audit/?utm_source=jetbrains&amp;utm_medium=marketplace&amp;utm_campaign=exp004_slopsquat">Flying Hippo Tech</vendor>
 
     <description><![CDATA[
@@ -31,7 +31,7 @@
 
     <change-notes><![CDATA[
         <ul>
-            <li>Initial JetBrains Marketplace release matching Open VSX v1.0.4 ruleset (<code>308+</code> installs, #1 in slopsquat).</li>
+            <li>v1.0.1: Upgraded live hosted verification and key activation endpoints to branded custom domain <code>slopsquat-api.tryouraitools.com</code>.</li>
             <li>Supports local zero-upload scanning of <code>package.json</code>, <code>requirements.txt</code>, <code>pyproject.toml</code>, <code>.junie/mcp.json</code>, and MCP config files.</li>
             <li>Adds 5 free daily live OSV/registry checks, instant <code>ch_...</code> activation, SARIF 2.1.0 export, and 1-click Copy Manager Expense Note.</li>
         </ul>

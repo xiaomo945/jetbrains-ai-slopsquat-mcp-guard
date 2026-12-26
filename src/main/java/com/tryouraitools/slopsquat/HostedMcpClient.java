@@ -11,8 +11,8 @@ import java.util.regex.Pattern;
 
 public final class HostedMcpClient {
 
-    public static final String GATEWAY_MCP_URL = "https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/mcp";
-    public static final String KEY_CLAIM_API_URL = "https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/v1/keys/claim";
+    public static final String GATEWAY_MCP_URL = "https://slopsquat-api.tryouraitools.com/mcp";
+    public static final String KEY_CLAIM_API_URL = "https://slopsquat-api.tryouraitools.com/v1/keys/claim";
 
     private static final Pattern CHECKOUT_ID_EXACT = Pattern.compile("^ch_[A-Za-z0-9_-]{6,120}$");
     private static final Pattern CHECKOUT_ID_QUERY = Pattern.compile("[?&]checkout_?id=(ch_[A-Za-z0-9_-]{6,120})", Pattern.CASE_INSENSITIVE);

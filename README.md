@@ -5,7 +5,6 @@ Stop AI-hallucinated supply-chain attacks (**slopsquatting**) and unsafe **MCP s
 > **100% Local Zero-Upload Scanner + Optional Live Registry & OSV Verification:**
 > - **30-Day Starter Pass ($9 one-time for 30 days, 1,000 live checks, no auto-renew)**: [Get $9 Starter Pass via Creem](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx)
 > - **Starter Pro ($19/mo, 1,000 live checks/mo + SARIF CI export)**: [Get Starter Pro via Creem](https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1)
-> - **Annual Pro Bundle ($49/yr, 10,000 live checks/mo)**: [Get Annual Pro via Creem](https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv)
 > - **Privacy Policy**: [tryouraitools.com/privacy](https://tryouraitools.com/privacy)
 
 ## Features

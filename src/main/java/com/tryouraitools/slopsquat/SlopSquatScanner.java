@@ -20,11 +20,11 @@ public final class SlopSquatScanner {
 
     public static final String STARTER_PASS_9_URL = "https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx";
     public static final String PRO_MONTHLY_19_URL = "https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1";
-    public static final String PRO_ANNUAL_49_URL = "https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv";
+    public static final String TEAM_PASS_49_URL = "https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce";
     public static final String TOOLKIT_URL = "https://tryouraitools.com/tools/vibecheck-rls-claude-audit/?utm_source=jetbrains&utm_medium=marketplace&utm_campaign=exp004_slopsquat";
     public static final String MANAGER_EXPENSE_NOTE =
             "Quick security request: I am using AI SlopSquat & MCP Config Guard in our JetBrains IDE to block AI-hallucinated packages (slopsquatting) and unsafe MCP configs before merge. " +
-            "Can I expense the $9/30d Starter Pass (1,000 live checks, no auto-renew: " + STARTER_PASS_9_URL + ") or $49/yr Annual Pro Bundle (10,000 live checks/mo: " + PRO_ANNUAL_49_URL + ")? " +
+            "Can I expense the $9 one-time 30d Solo Pass (1,000 live calls, zero auto-renew: " + STARTER_PASS_9_URL + ") or $49 one-time 90d Team Pass (up to 5 devs, 15,000 live calls, zero auto-renew: " + TEAM_PASS_49_URL + ")? " +
             "Instant PDF/VAT receipt via Creem included.";
 
     private static final List<String> POPULAR_NPM = List.of(
@@ -464,9 +464,9 @@ public final class SlopSquatScanner {
             }
         }
         sb.append("\n---\n");
-        sb.append("- **30-Day Starter Pass ($9 one-time, 1,000 live checks, instant PDF/VAT receipt)**: ").append(STARTER_PASS_9_URL).append("\n");
-        sb.append("- **Starter Pro ($19/mo)**: ").append(PRO_MONTHLY_19_URL).append("\n");
-        sb.append("- **Annual Pro Bundle ($49/yr, 10,000 live checks/mo)**: ").append(PRO_ANNUAL_49_URL).append("\n");
+        sb.append("- **30-Day Solo Pass ($9 one-time, 1,000 live calls, zero auto-renew, instant PDF/VAT receipt)**: ").append(STARTER_PASS_9_URL).append("\n");
+        sb.append("- **90-Day Team Pass ($49 one-time, up to 5 devs, 15,000 live calls, zero auto-renew)**: ").append(TEAM_PASS_49_URL).append("\n");
+        sb.append("- **Starter Pro ($19/mo, cancel anytime)**: ").append(PRO_MONTHLY_19_URL).append("\n");
         sb.append("- **Web Security Toolkit**: ").append(TOOLKIT_URL).append("\n");
         return sb.toString();
     }

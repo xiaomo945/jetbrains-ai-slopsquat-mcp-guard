@@ -45,19 +45,19 @@ public final class LiveVerifyAction extends AnAction implements DumbAware {
                         if (live.quotaExceeded) {
                             SlopSquatToolWindowFactory.updateResults(
                                     project,
-                                    "Free daily limit (5/day) reached. Unlock 1,000 checks for $9 (30d, no auto-renew).",
+                                    "Hosted call limit reached (free tier shares 2 calls/day per IP). Local scans remain free.",
                                     live.rawBody
                             );
                             int choice = Messages.showDialog(
                                     project,
-                                    "You reached the 5/day free live check quota.\nUnlock 1,000 live checks for 30 days with the $9 Starter Pass (no auto-renew, instant PDF/VAT receipt via Creem).",
-                                    "AI SlopSquat Guard - Upgrade to $9 Starter Pass",
-                                    new String[]{"Get $9 Starter Pass", "Annual Pro ($49/yr)", "Close"},
+                                    "Free calls unavailable for this IP (2 free calls/day per IP), or your paid key quota is limited.\nUnlock 1,000 live calls for 30 days ($9 one-time Solo Pass) or 15,000 calls for 90 days ($49 one-time Team Pass, zero auto-renew, instant PDF/VAT receipt via Creem).",
+                                    "AI SlopSquat Guard - Hosted Call Limit",
+                                    new String[]{"Get $9 Solo Pass (30d)", "Get $49 Team Pass (90d)", "Close"},
                                     0,
                                     Messages.getInformationIcon()
                             );
                             if (choice == 0) BrowserUtil.browse(SlopSquatScanner.STARTER_PASS_9_URL);
-                            else if (choice == 1) BrowserUtil.browse(SlopSquatScanner.PRO_ANNUAL_49_URL);
+                            else if (choice == 1) BrowserUtil.browse(SlopSquatScanner.TEAM_PASS_49_URL);
                             return;
                         }
                         String remLabel = live.remainingHeader.isEmpty() ? "" : (" | Remaining: " + live.remainingHeader);

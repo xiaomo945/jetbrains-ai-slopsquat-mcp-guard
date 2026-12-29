@@ -92,6 +92,9 @@ class SlopSquatScannerTest {
 
         String md = SlopSquatScanner.buildMarkdownReport(res);
         assertTrue(md.contains("prod_34dKCEf27Tx4xWTisGufUx"));
+        assertTrue(md.contains("prod_1CENIyBiLdpYRZkObnGTce"));
+        assertFalse(md.contains("prod_4jslo9QjLAJehF1jED0zLv"));
+        assertFalse(md.toLowerCase().contains("annual pro"));
         assertFalse(md.toLowerCase().contains("useaitools" + ".me"));
     }
 

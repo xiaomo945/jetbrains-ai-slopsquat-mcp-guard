@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>com.tryouraitools.slopsquat-mcp-guard</id>
     <name>AI SlopSquat &amp; MCP Config Guard</name>
-    <version>1.0.1</version>
+    <version>1.0.2</version>
     <vendor email="support@tryouraitools.com" url="https://tryouraitools.com/tools/vibecheck-rls-claude-audit/?utm_source=jetbrains&amp;utm_medium=marketplace&amp;utm_campaign=exp004_slopsquat">Flying Hippo Tech</vendor>
 
     <description><![CDATA[
@@ -17,23 +17,23 @@
 
         <h3>Optional Live Verification &amp; Pro Export (Creem)</h3>
         <ul>
-            <li><b>Free Live Sandbox</b>: 5 free daily live npm/PyPI existence, 30-day age, and OSV.dev CVE checks (package names only, no signup).</li>
-            <li><b>30-Day Starter Pass ($9 one-time for 30 days, no auto-renew)</b>: 1,000 live checks via instant <code>ch_...</code> checkout ID activation.</li>
-            <li><b>Starter Pro ($19/mo)</b>: 1,000 live checks/mo + 1-click SARIF 2.1.0 &amp; Markdown PR security report export.</li>
-            <li><b>Annual Pro Bundle ($49/yr)</b>: 10,000 live checks/mo across IDE and Hosted MCP gateway.</li>
+            <li><b>Free Live Sandbox</b>: 2 free calls/day per IP for live npm/PyPI existence, 30-day age, and OSV.dev CVE checks (package names and versions only, no signup). Registry and OSV lookups are separate gateway calls.</li>
+            <li><b>30-Day Solo Pass ($9 one-time for 30 days, zero auto-renew)</b>: 1,000 live calls via instant <code>ch_...</code> checkout ID activation.</li>
+            <li><b>90-Day Team Pass ($49 one-time for 90 days, up to 5 devs, zero auto-renew)</b>: 15,000 live calls shared across 5 Track B Hosted MCP gateways.</li>
+            <li><b>Starter Pro ($19/mo, cancel anytime)</b>: 1,000 live calls/mo + 1-click SARIF 2.1.0 &amp; Markdown PR security report export.</li>
         </ul>
 
-        <p><a href="https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx">Get $9 Starter Pass (30d, 1,000 calls)</a> |
-           <a href="https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1">Starter Pro ($19/mo)</a> |
-           <a href="https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv">Annual Pro ($49/yr)</a></p>
+        <p><a href="https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx">Get $9 Solo Pass (30d, 1,000 calls)</a> |
+           <a href="https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce">Get $49 Team Pass (90d, 15,000 calls)</a> |
+           <a href="https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1">Starter Pro ($19/mo)</a></p>
         <p><a href="https://tryouraitools.com/privacy">Privacy Policy</a></p>
     ]]></description>
 
     <change-notes><![CDATA[
         <ul>
+            <li>v1.0.2: Aligned live hosted quota copy to <code>2 free calls/day per IP</code> and updated $49 hosted pricing to the <code>$49 one-time 90-day Team Pass</code> (zero auto-renew, 15,000 calls, up to 5 devs).</li>
             <li>v1.0.1: Upgraded live hosted verification and key activation endpoints to branded custom domain <code>slopsquat-api.tryouraitools.com</code>.</li>
             <li>Supports local zero-upload scanning of <code>package.json</code>, <code>requirements.txt</code>, <code>pyproject.toml</code>, <code>.junie/mcp.json</code>, and MCP config files.</li>
-            <li>Adds 5 free daily live OSV/registry checks, instant <code>ch_...</code> activation, SARIF 2.1.0 export, and 1-click Copy Manager Expense Note.</li>
         </ul>
     ]]></change-notes>
 
@@ -58,15 +58,15 @@
                     description="Zero-upload local scan of package.json, requirements.txt, pyproject.toml, and MCP configs"/>
             <action id="com.tryouraitools.slopsquat.LiveVerify"
                     class="com.tryouraitools.slopsquat.LiveVerifyAction"
-                    text="Verify Live npm/PyPI 404 &amp; OSV CVEs (5 Free/Day)"
-                    description="Explicit opt-in cloud check sending package names only to Hosted MCP gateway"/>
+                    text="Verify Live npm/PyPI 404 &amp; OSV CVEs (2 Free Calls/Day per IP)"
+                    description="Explicit opt-in cloud check sending package names and versions only to Hosted MCP gateway"/>
             <action id="com.tryouraitools.slopsquat.ExportSarif"
                     class="com.tryouraitools.slopsquat.ExportSarifAction"
                     text="Export SARIF 2.1.0 &amp; Markdown Security Report"
                     description="Write .slopsquat-guard/report.sarif.json and security-report.md"/>
             <action id="com.tryouraitools.slopsquat.ActivateKey"
                     class="com.tryouraitools.slopsquat.ActivateKeyAction"
-                    text="Activate $9 Starter Pass (Paste ch_... Checkout ID)"
+                    text="Activate $9 Solo / $49 Team Pass (Paste ch_... Checkout ID)"
                     description="Claim and save your Pro Bearer key in JetBrains PasswordSafe"/>
             <action id="com.tryouraitools.slopsquat.CopyExpenseNote"
                     class="com.tryouraitools.slopsquat.CopyExpenseNoteAction"

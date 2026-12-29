@@ -67,7 +67,7 @@ public final class SlopSquatToolWindowFactory implements ToolWindowFactory, Dumb
 
         JPanel buttons = new JPanel(new FlowLayout(FlowLayout.LEFT, 6, 4));
         buttons.add(makeActionButton(project, "Scan Project (Free)", "com.tryouraitools.slopsquat.ScanWorkspace"));
-        buttons.add(makeActionButton(project, "Verify Live 5/Day", "com.tryouraitools.slopsquat.LiveVerify"));
+        buttons.add(makeActionButton(project, "Verify Live (2/day IP)", "com.tryouraitools.slopsquat.LiveVerify"));
         buttons.add(makeActionButton(project, "Export SARIF", "com.tryouraitools.slopsquat.ExportSarif"));
         buttons.add(makeActionButton(project, "Activate $9 Pass", "com.tryouraitools.slopsquat.ActivateKey"));
         buttons.add(makeActionButton(project, "Copy Expense Note", "com.tryouraitools.slopsquat.CopyExpenseNote"));
@@ -90,9 +90,9 @@ public final class SlopSquatToolWindowFactory implements ToolWindowFactory, Dumb
                 "Supported files:\n" +
                 "  - package.json, requirements.txt, pyproject.toml\n" +
                 "  - .junie/mcp.json, .cursor/mcp.json, .vscode/mcp.json, mcp.json, claude_desktop_config.json\n\n" +
-                "Optional live cloud check (5 free/day, package names only):\n" +
+                "Optional live cloud check (2 free calls/day per IP, package names and versions only):\n" +
                 "  - Verifies npm/PyPI 404 hallucinated packages, <30d slopsquatting age, and OSV.dev CVEs.\n" +
-                "  - Need more? $9 30-Day Starter Pass (1,000 calls, instant Creem PDF/VAT receipt, no auto-renew)."
+                "  - Need more? $9 one-time 30d Solo Pass (1,000 calls) or $49 one-time 90d Team Pass (15,000 calls, zero auto-renew, Creem PDF/VAT receipt)."
         );
         OUTPUT_BY_PROJECT.put(project, output);
 

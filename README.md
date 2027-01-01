@@ -19,3 +19,8 @@ Stop AI-hallucinated supply-chain attacks (**slopsquatting**) and unsafe **MCP s
 ```bash
 gradle test buildPlugin verifyPlugin
 ```
+
+## Companion IDE Editions
+
+- **VS Code Marketplace**: [Install flyinghippo.ai-slopsquat-mcp-guard](https://marketplace.visualstudio.com/items?itemName=flyinghippo.ai-slopsquat-mcp-guard)
+- **Open VSX (Cursor / Windsurf / VSCodium)**: [Install flyinghippo.ai-slopsquat-mcp-guard](https://open-vsx.org/extension/flyinghippo/ai-slopsquat-mcp-guard)
